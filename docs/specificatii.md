@@ -21,3 +21,10 @@
 - Interfața trebuie să fie clară și ușor de citit.
 - Formularele trebuie să verifice completarea câmpurilor obligatorii.
 
+## Rolurile utilizatorilor
+
+| Rol | Ce poate face |
+|---|---|
+| Secretariat | Adaugă elevi, caută și filtrează lista, vizualizează datele elevilor și statisticile |
+| Diriginte | Vizualizează situația școlară și absențele elevilor din clasa sa |
+| Administrator | Gestionează conturile, clasele și setările aplicației |
