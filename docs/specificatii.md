@@ -11,3 +11,13 @@
 - Aplicația afișează numărul absențelor motivate și nemotivate.
 - Aplicația afișează statistici despre elevi și clase.
 
+## Cerințe nefuncționale
+
+- Aplicația trebuie să fie simplă și ușor de utilizat.
+- Datele elevilor trebuie să fie protejate.
+- Aplicația trebuie să funcționeze rapid.
+- Informațiile afișate trebuie să fie corecte și actualizate.
+- Aplicația trebuie să funcționeze fără erori.
+- Interfața trebuie să fie clară și ușor de citit.
+- Formularele trebuie să verifice completarea câmpurilor obligatorii.
+
