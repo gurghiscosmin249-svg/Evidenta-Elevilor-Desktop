@@ -33,7 +33,7 @@ Prototip pentru o aplicație desktop de administrare școlară (EduTrack). Aplic
 
 ## Prototip Figma
 
-Link către prototipul interactiv: va fi adăugat
+https://www.figma.com/design/kHzZxgf0j0hE5HhZOpZw2q/Eviden%C8%9Ba-elevilor-%C8%99i-a-reu%C8%99itei-%C8%99colare?node-id=0-1&t=S8904yEIAGHbah0y-1
 
 ## Capturi de ecran
 
